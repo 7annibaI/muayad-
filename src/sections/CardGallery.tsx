@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
 import { FiArrowLeft } from 'react-icons/fi';
 
-import img1 from '../assets/cards/_DSC7005.JPG';
-import img2 from '../assets/cards/_DSC7147.JPG';
-import img3 from '../assets/cards/_DSC7170.JPG';
-import img4 from '../assets/cards/_DSC7423.JPG';
+import img1 from '../assets/Cards/_DSC7005.JPG';
+import img2 from '../assets/Cards/_DSC7147.JPG';
+import img3 from '../assets/Cards/_DSC7170.JPG';
+import img4 from '../assets/Cards/_DSC7423.JPG';
 
 const cards = [
   { heading: 'التغذية', description: 'خطط وجبات مخصصة تناسب هدفك ونمط حياتك اليومي', imgSrc: img1 },
